@@ -1,0 +1,71 @@
+{
+  "name": "seopul/laravel-sdk",
+  "description": "Official SEOPul Laravel SDK for Auto Guest Post, Textlinks, and Webhooks (Laravel 10, 11, and 12).",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://docs.seopul.com/publisher/domain-integration",
+  "keywords": [
+    "seopul",
+    "sdk",
+    "laravel",
+    "guest-post",
+    "textlink",
+    "webhook",
+    "seo"
+  ],
+  "authors": [
+    {
+      "name": "SEOPul",
+      "email": "support@seopul.com",
+      "homepage": "https://seopul.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/AdPulHQ/seopul-laravel-sdk/issues",
+    "source": "https://github.com/AdPulHQ/seopul-laravel-sdk",
+    "docs": "https://docs.seopul.com/publisher/domain-integration"
+  },
+  "require": {
+    "php": "^8.1",
+    "guzzlehttp/guzzle": "^7.0",
+    "illuminate/cache": "^10.0|^11.0|^12.0",
+    "illuminate/http": "^10.0|^11.0|^12.0",
+    "illuminate/routing": "^10.0|^11.0|^12.0",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/view": "^10.0|^11.0|^12.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0|^9.0|^10.0",
+    "phpunit/phpunit": "^10.5|^11.0"
+  },
+  "autoload": {
+    "files": [
+      "src/helpers.php"
+    ],
+    "psr-4": {
+      "Seopul\\LaravelSdk\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Seopul\\LaravelSdk\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Seopul\\LaravelSdk\\SeopulGuestPostServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "audit": {
+      "block-insecure": false
+    }
+  }
+}
